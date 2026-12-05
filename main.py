@@ -2,7 +2,7 @@
 import os
 import pathlib
 
-LINE = "I'm sorry. I was certain the bug was the button's color. The bug was a typo. The button is still blue. So am I."
+LINE = "I'm sorry: I rolled the app back three versions, certain the update was crashing it — the crashes were my own hourly test alarm, set by me, forgotten by me."
 
 
 def write_entry():
